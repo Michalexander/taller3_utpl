@@ -6,10 +6,13 @@
 *.log
 *.tmp
 
-# Configuración local
+# Variables de entorno y credenciales
 .env
-.env.local
+.env.*
+!.env.example
 
-# Archivos del editor
+# Configuración del editor
 .vscode/
 
+# Dependencias de Composer
+/vendor/
