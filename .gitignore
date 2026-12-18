@@ -15,9 +15,14 @@
 # Configuración del editor
 .vscode/
 
+<<<<<<< HEAD
+# Dependencias de Composer
+/vendor/
+=======
 # Dependencias de Node.js
 node_modules/
 
 # Archivos privados
 *.pem
 *.key
+>>>>>>> origin/develop
