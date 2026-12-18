@@ -1,3 +1,4 @@
+
 # Archivos de macOS
 .DS_Store
 **/.DS_Store
@@ -14,5 +15,14 @@
 # Configuración del editor
 .vscode/
 
+<<<<<<< HEAD
 # Dependencias de Composer
 /vendor/
+=======
+# Dependencias de Node.js
+node_modules/
+
+# Archivos privados
+*.pem
+*.key
+>>>>>>> origin/develop
